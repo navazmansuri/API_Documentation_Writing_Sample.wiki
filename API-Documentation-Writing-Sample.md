@@ -16,3 +16,45 @@ The stripe API supports the following authentication
 3. Basic Auth
 4. OAuth 1
 etc.
+
+### Balance Check on Credit Card
+You can use Balance API to check the available balance on the Credit Card.
+
+
+### Request
+`GET` operation is possible only for this request.
+
+Endpoint URL `{{baseUrl}}/v1/balance`
+
+### Response
+The response will return the standard code
+
+Response Code `200: OK`
+Response Code  `400: Bad Request`
+
+
+`{`
+    `"object": "balance",`
+    `"available": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "inr",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `],`
+    `"livemode": false,`
+    `"pending": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "inr",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `]`
+`}`
+
+
+### Parameters: You can have the parameters as `Value: Key:`
